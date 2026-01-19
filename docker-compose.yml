@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  zuma-game:
+    build: .
+    ports:
+      - "5175:5175"
+      - "3302:3302"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - CHOKIDAR_USEPOLLING=true
